@@ -1,0 +1,1 @@
+![Sign_Up](C:\Users\Skill07\Desktop\SpeechtoText\Sign_Up.png)
